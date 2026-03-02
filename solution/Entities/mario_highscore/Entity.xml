@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name LocalizedName="Mario High Score" OriginalName="mario_highscore">mario_highscore</Name>
+  <EntityInfo>
+    <entity Name="mario_highscore">
+      <LocalizedNames>
+        <LocalizedName description="Mario High Score" languagecode="1033" />
+      </LocalizedNames>
+      <LocalizedCollectionNames>
+        <LocalizedCollectionName description="Mario High Scores" languagecode="1033" />
+      </LocalizedCollectionNames>
+      <Descriptions>
+        <Description description="Leaderboard scores for the Mario Power Platform game" languagecode="1033" />
+      </Descriptions>
+      <attributes>
+        <!-- Primary name field -->
+        <attribute PhysicalName="mario_name">
+          <Type>string</Type>
+          <Name>mario_name</Name>
+          <LogicalName>mario_name</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <MaxLength>50</MaxLength>
+          <Format>Text</Format>
+          <ImeMode>auto</ImeMode>
+          <LocalizedNames>
+            <LocalizedName description="Player Name" languagecode="1033" />
+          </LocalizedNames>
+        </attribute>
+        <!-- Score -->
+        <attribute PhysicalName="mario_score">
+          <Type>integer</Type>
+          <Name>mario_score</Name>
+          <LogicalName>mario_score</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <MinValue>0</MinValue>
+          <MaxValue>2147483647</MaxValue>
+          <LocalizedNames>
+            <LocalizedName description="Score" languagecode="1033" />
+          </LocalizedNames>
+        </attribute>
+        <!-- Coins -->
+        <attribute PhysicalName="mario_coins">
+          <Type>integer</Type>
+          <Name>mario_coins</Name>
+          <LogicalName>mario_coins</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <MinValue>0</MinValue>
+          <MaxValue>999</MaxValue>
+          <LocalizedNames>
+            <LocalizedName description="Coins" languagecode="1033" />
+          </LocalizedNames>
+        </attribute>
+        <!-- Time remaining -->
+        <attribute PhysicalName="mario_timeremaining">
+          <Type>integer</Type>
+          <Name>mario_timeremaining</Name>
+          <LogicalName>mario_timeremaining</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <MinValue>0</MinValue>
+          <MaxValue>400</MaxValue>
+          <LocalizedNames>
+            <LocalizedName description="Time Remaining" languagecode="1033" />
+          </LocalizedNames>
+        </attribute>
+        <!-- World completed -->
+        <attribute PhysicalName="mario_world">
+          <Type>string</Type>
+          <Name>mario_world</Name>
+          <LogicalName>mario_world</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <MaxLength>10</MaxLength>
+          <Format>Text</Format>
+          <ImeMode>auto</ImeMode>
+          <LocalizedNames>
+            <LocalizedName description="World" languagecode="1033" />
+          </LocalizedNames>
+        </attribute>
+      </attributes>
+      <EntitySetName>mario_highscores</EntitySetName>
+      <IsBPFEntity>0</IsBPFEntity>
+    </entity>
+  </EntityInfo>
+</Entity>

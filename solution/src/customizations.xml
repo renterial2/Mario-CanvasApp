@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Entities>
+    <!-- mario_highscore and mario_savegame entities are defined in Entities/ folders -->
+  </Entities>
+  <CustomControls>
+    <CustomControl Name="MarioNES.MarioGameControl" Version="1.0.0">
+      <CustomControlResource Description="" Version="1.0.0"
+        CompatibleDataTypes="" Name="MarioNES.MarioGameControl"
+        IsManaged="false" IsSystem="false" ClientType="Web">
+        <FileResources>
+          <FileResource FileResourceName="MarioNES.MarioGameControl/bundle.js" />
+          <FileResource FileResourceName="MarioNES.MarioGameControl/css/MarioGameControl.css" />
+          <FileResource FileResourceName="MarioNES.MarioGameControl/ControlManifest.xml" />
+        </FileResources>
+      </CustomControlResource>
+    </CustomControl>
+  </CustomControls>
+  <SolutionPluginAssemblies />
+  <EntityMaps />
+  <EntityRelationships />
+  <OrganizationSettings />
+  <optionsets />
+  <CustomActions />
+  <Workflows />
+  <Templates />
+  <SystemForms />
+  <Views />
+  <FieldSecurityProfiles />
+  <Roles />
+  <ConnectionReferences />
+  <Languages>
+    <Language>1033</Language>
+  </Languages>
+</ImportExportXml>

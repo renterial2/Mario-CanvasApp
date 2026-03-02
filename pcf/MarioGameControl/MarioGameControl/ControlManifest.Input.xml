@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest>
+  <control namespace="MarioNES" constructor="MarioGameControl" version="1.0.0"
+    display-name-key="MarioGameControl" description-key="MarioGameControl_Desc"
+    control-type="standard" supports-fullscreen="true">
+
+    <!-- Properties exposed to Canvas App -->
+    <property name="PlayerName" display-name-key="PlayerName" description-key="PlayerName_Desc"
+      of-type="SingleLine.Text" usage="input" required="false" default-value="Player1" />
+
+    <property name="Score" display-name-key="Score" description-key="Score_Desc"
+      of-type="Whole.None" usage="output" />
+
+    <property name="Lives" display-name-key="Lives" description-key="Lives_Desc"
+      of-type="Whole.None" usage="output" />
+
+    <property name="Coins" display-name-key="Coins" description-key="Coins_Desc"
+      of-type="Whole.None" usage="output" />
+
+    <property name="TimeRemaining" display-name-key="TimeRemaining" description-key="TimeRemaining_Desc"
+      of-type="Whole.None" usage="output" />
+
+    <property name="GameState" display-name-key="GameState" description-key="GameState_Desc"
+      of-type="SingleLine.Text" usage="output" />
+
+    <!-- Resources -->
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="css/MarioGameControl.css" order="1" />
+    </resources>
+  </control>
+</manifest>

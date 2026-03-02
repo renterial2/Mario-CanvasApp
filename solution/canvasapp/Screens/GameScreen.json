@@ -1,0 +1,49 @@
+{
+  "TopParent": {
+    "Name": "GameScreen",
+    "ControlTypeId": "screen",
+    "Properties": {
+      "Fill": "=RGBA(0,0,0,1)"
+    },
+    "Children": [
+      {
+        "Name": "MarioGameControl1",
+        "ControlTypeId": "pcf_control",
+        "Properties": {
+          "X":      "=0",
+          "Y":      "=0",
+          "Width":  "=Parent.Width",
+          "Height": "=Parent.Height",
+          "ZIndex": "=1",
+          "PlayerName":          "=PlayerNameInput.Text",
+          "CustomControlId":     "MarioNES.MarioGameControl",
+          "CustomControlVersion":"1.0.0"
+        },
+        "ControlPropertyBindings": {
+          "Score":         "=MarioGameControl1.Score",
+          "Lives":         "=MarioGameControl1.Lives",
+          "Coins":         "=MarioGameControl1.Coins",
+          "TimeRemaining": "=MarioGameControl1.TimeRemaining",
+          "GameState":     "=MarioGameControl1.GameState"
+        }
+      },
+      {
+        "Name": "SaveScoreButton",
+        "ControlTypeId": "button",
+        "Properties": {
+          "X":      "=Parent.Width / 2 - 80",
+          "Y":      "=Parent.Height - 40",
+          "Width":  "=160",
+          "Height": "=32",
+          "ZIndex": "=2",
+          "Visible":        "=MarioGameControl1.GameState = \"win\" Or MarioGameControl1.GameState = \"gameover\"",
+          "Text":           "=\"Save Score\"",
+          "Fill":           "=RGBA(198,0,0,1)",
+          "Color":          "=RGBA(255,255,255,1)",
+          "BorderRadius":   "=4",
+          "OnSelect":       "=Patch(mario_highscores, Defaults(mario_highscores), {mario_name: PlayerNameInput.Text, mario_score: MarioGameControl1.Score, mario_coins: MarioGameControl1.Coins, mario_timeremaining: MarioGameControl1.TimeRemaining, mario_world: \"1-1\"}); Navigate(LeaderboardScreen, ScreenTransition.Fade)"
+        }
+      }
+    ]
+  }
+}

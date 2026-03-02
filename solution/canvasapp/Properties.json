@@ -1,0 +1,17 @@
+{
+  "AppName": "Super Mario Bros – Power Platform",
+  "Id": "mario-nes-powerplatform-app",
+  "LogoFileName": "",
+  "BackgroundColor": "rgba(0, 0, 0, 1)",
+  "Author": "Power Platform",
+  "ConnectorIcons": {},
+  "DocumentLayoutWidth": 375,
+  "DocumentLayoutHeight": 812,
+  "DocumentLayoutScaleToFit": false,
+  "DocumentLayoutOrientation": "portrait",
+  "AllowErrorDialog": false,
+  "AutoSaveOnExit": false,
+  "IsPremiumGatedWithMSA": false,
+  "AppInsightsEnabled": false,
+  "IsAutoSaveEnabled": false
+}

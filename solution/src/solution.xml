@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml version="9.2.24.10" SolutionPackageVersion="9.2" languagecode="1033"
+  generatedBy="CRMExport" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SolutionManifest>
+    <UniqueName>MarioNESSolution</UniqueName>
+    <LocalizedNames>
+      <LocalizedName description="Super Mario Bros – Power Platform Edition" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="World 1-1 recreation of the 1985 Nintendo NES Super Mario Bros, built as a Power Platform Canvas App with PCF game engine." languagecode="1033" />
+    </Descriptions>
+    <Version>1.0.0.0</Version>
+    <Managed>false</Managed>
+    <Publisher>
+      <UniqueName>MarioPublisher</UniqueName>
+      <LocalizedNames>
+        <LocalizedName description="Mario Publisher" languagecode="1033" />
+      </LocalizedNames>
+      <Descriptions />
+      <EMailAddress />
+      <SupportingWebsiteUrl />
+      <CustomizationPrefix>mario</CustomizationPrefix>
+      <CustomizationOptionValuePrefix>10000</CustomizationOptionValuePrefix>
+      <Addresses>
+        <Address AddressNumber="1" AddressTypeCode="1">
+          <City />
+          <Country />
+          <Fax />
+          <FreightTermsCode xsi:nil="true" />
+          <ImportSequenceNumber xsi:nil="true" />
+          <Latitude xsi:nil="true" />
+          <Line1 />
+          <Line2 />
+          <Line3 />
+          <Longitude xsi:nil="true" />
+          <Name />
+          <PostalCode />
+          <PostOfficeBox />
+          <PrimaryContactName />
+          <ShippingMethodCode xsi:nil="true" />
+          <StateOrProvince />
+          <Telephone1 />
+          <Telephone2 />
+          <Telephone3 />
+          <TimeZoneRuleVersionNumber xsi:nil="true" />
+          <UPSZone />
+          <UTCOffset xsi:nil="true" />
+          <WebSiteURL />
+        </Address>
+      </Addresses>
+    </Publisher>
+    <RootComponents>
+      <!-- PCF Control -->
+      <RootComponent type="66" schemaName="MarioNES.MarioGameControl" behavior="0" />
+      <!-- Dataverse Tables -->
+      <RootComponent type="1" schemaName="mario_highscore" behavior="0" />
+      <RootComponent type="1" schemaName="mario_savegame"  behavior="0" />
+    </RootComponents>
+    <MissingDependencies />
+  </SolutionManifest>
+</ImportExportXml>

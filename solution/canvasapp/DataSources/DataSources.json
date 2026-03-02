@@ -1,0 +1,33 @@
+{
+  "DataSources": [
+    {
+      "Name": "mario_highscores",
+      "Type": "DataverseConnector",
+      "DatasetName": "default",
+      "TableName": "mario_highscores",
+      "ColumnNames": [
+        "mario_highscoreid",
+        "mario_name",
+        "mario_score",
+        "mario_coins",
+        "mario_timeremaining",
+        "mario_world",
+        "createdon"
+      ]
+    },
+    {
+      "Name": "mario_savegames",
+      "Type": "DataverseConnector",
+      "DatasetName": "default",
+      "TableName": "mario_savegames",
+      "ColumnNames": [
+        "mario_savegameid",
+        "mario_playername",
+        "mario_score",
+        "mario_lives",
+        "mario_coins",
+        "mario_level"
+      ]
+    }
+  ]
+}

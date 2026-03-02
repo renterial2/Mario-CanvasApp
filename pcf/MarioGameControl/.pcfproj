@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.PowerApps.MSBuild.Pcf/1.0.6">
+  <PropertyGroup>
+    <Name>MarioGameControl</Name>
+    <ProjectGuid>a3f1d2e4-5b6c-7d8e-9f0a-1b2c3d4e5f6a</ProjectGuid>
+    <OutputPath>$(MSBuildThisFileDirectory)out\solutions\</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.PowerApps.MSBuild.Pcf" Version="1.0.6" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,116 @@
+{
+  "TopParent": {
+    "Name": "LeaderboardScreen",
+    "ControlTypeId": "screen",
+    "Properties": {
+      "Fill":    "=RGBA(0,0,0,1)",
+      "OnVisible": "=ClearCollect(TopScores, Sort(mario_highscores, mario_score, SortOrder.Descending))"
+    },
+    "Children": [
+      {
+        "Name": "LeaderboardTitle",
+        "ControlTypeId": "label",
+        "Properties": {
+          "X":      "=0",
+          "Y":      "=28",
+          "Width":  "=Parent.Width",
+          "Height": "=40",
+          "Text":   "=\"🏆  HIGH SCORES\"",
+          "Color":  "=RGBA(255,220,0,1)",
+          "Size":   "=18",
+          "Bold":   "=true",
+          "Align":  "=Align.Center",
+          "Font":   "=Font.'Courier New'"
+        }
+      },
+      {
+        "Name": "ScoreGallery",
+        "ControlTypeId": "gallery",
+        "Properties": {
+          "X":            "=20",
+          "Y":            "=90",
+          "Width":        "=Parent.Width - 40",
+          "Height":       "=Parent.Height - 160",
+          "Items":        "=FirstN(TopScores, 10)",
+          "TemplateSize": "=48",
+          "ShowScrollbar":"=false"
+        },
+        "Children": [
+          {
+            "Name": "RankLabel",
+            "ControlTypeId": "label",
+            "Properties": {
+              "X":    "=0",
+              "Y":    "=0",
+              "Width":"=36",
+              "Height":"=48",
+              "Text": "=Text(ThisItem.Rank, \"#0\")",
+              "Color":"=RGBA(255,255,255,0.6)",
+              "Size": "=12",
+              "Font": "=Font.'Courier New'",
+              "Align":"=Align.Right"
+            }
+          },
+          {
+            "Name": "NameLabel",
+            "ControlTypeId": "label",
+            "Properties": {
+              "X":    "=48",
+              "Y":    "=0",
+              "Width":"=120",
+              "Height":"=48",
+              "Text": "=Upper(ThisItem.mario_name)",
+              "Color":"=RGBA(255,220,0,1)",
+              "Size": "=13",
+              "Bold": "=true",
+              "Font": "=Font.'Courier New'"
+            }
+          },
+          {
+            "Name": "ScoreLabel",
+            "ControlTypeId": "label",
+            "Properties": {
+              "X":    "=180",
+              "Y":    "=0",
+              "Width":"=120",
+              "Height":"=48",
+              "Text": "=Text(ThisItem.mario_score, \"000000\")",
+              "Color":"=RGBA(255,255,255,1)",
+              "Size": "=13",
+              "Font": "=Font.'Courier New'",
+              "Align":"=Align.Right"
+            }
+          },
+          {
+            "Name": "SeparatorLine",
+            "ControlTypeId": "label",
+            "Properties": {
+              "X":    "=0",
+              "Y":    "=44",
+              "Width":"=Parent.Width",
+              "Height":"=1",
+              "Fill": "=RGBA(255,255,255,0.15)",
+              "Text": "=\"\""
+            }
+          }
+        ]
+      },
+      {
+        "Name": "BackButton",
+        "ControlTypeId": "button",
+        "Properties": {
+          "X":          "=Parent.Width/2 - 80",
+          "Y":          "=Parent.Height - 60",
+          "Width":      "=160",
+          "Height":     "=44",
+          "Text":       "=\"◀  BACK\"",
+          "Fill":       "=RGBA(60,60,60,1)",
+          "Color":      "=RGBA(255,255,255,1)",
+          "Font":       "=Font.'Courier New'",
+          "BorderRadius":"=6",
+          "OnSelect":   "=Back()"
+        }
+      }
+    ]
+  }
+}

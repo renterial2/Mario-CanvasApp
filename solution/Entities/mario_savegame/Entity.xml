@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name LocalizedName="Mario Save Game" OriginalName="mario_savegame">mario_savegame</Name>
+  <EntityInfo>
+    <entity Name="mario_savegame">
+      <LocalizedNames>
+        <LocalizedName description="Mario Save Game" languagecode="1033" />
+      </LocalizedNames>
+      <LocalizedCollectionNames>
+        <LocalizedCollectionName description="Mario Save Games" languagecode="1033" />
+      </LocalizedCollectionNames>
+      <Descriptions>
+        <Description description="Player save game progress for the Mario Power Platform game" languagecode="1033" />
+      </Descriptions>
+      <attributes>
+        <attribute PhysicalName="mario_playername">
+          <Type>string</Type>
+          <Name>mario_playername</Name>
+          <LogicalName>mario_playername</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <MaxLength>50</MaxLength>
+          <Format>Text</Format>
+          <ImeMode>auto</ImeMode>
+          <LocalizedNames>
+            <LocalizedName description="Player Name" languagecode="1033" />
+          </LocalizedNames>
+        </attribute>
+        <attribute PhysicalName="mario_score">
+          <Type>integer</Type>
+          <Name>mario_score</Name>
+          <LogicalName>mario_score</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <MinValue>0</MinValue>
+          <MaxValue>2147483647</MaxValue>
+          <LocalizedNames>
+            <LocalizedName description="Score" languagecode="1033" />
+          </LocalizedNames>
+        </attribute>
+        <attribute PhysicalName="mario_lives">
+          <Type>integer</Type>
+          <Name>mario_lives</Name>
+          <LogicalName>mario_lives</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <MinValue>0</MinValue>
+          <MaxValue>99</MaxValue>
+          <LocalizedNames>
+            <LocalizedName description="Lives" languagecode="1033" />
+          </LocalizedNames>
+        </attribute>
+        <attribute PhysicalName="mario_coins">
+          <Type>integer</Type>
+          <Name>mario_coins</Name>
+          <LogicalName>mario_coins</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <MinValue>0</MinValue>
+          <MaxValue>999</MaxValue>
+          <LocalizedNames>
+            <LocalizedName description="Coins" languagecode="1033" />
+          </LocalizedNames>
+        </attribute>
+        <attribute PhysicalName="mario_level">
+          <Type>string</Type>
+          <Name>mario_level</Name>
+          <LogicalName>mario_level</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <MaxLength>10</MaxLength>
+          <Format>Text</Format>
+          <ImeMode>auto</ImeMode>
+          <LocalizedNames>
+            <LocalizedName description="Level" languagecode="1033" />
+          </LocalizedNames>
+        </attribute>
+      </attributes>
+      <EntitySetName>mario_savegames</EntitySetName>
+      <IsBPFEntity>0</IsBPFEntity>
+    </entity>
+  </EntityInfo>
+</Entity>

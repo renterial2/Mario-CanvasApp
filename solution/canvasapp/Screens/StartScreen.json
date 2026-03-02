@@ -1,0 +1,123 @@
+{
+  "TopParent": {
+    "Name": "StartScreen",
+    "ControlTypeId": "screen",
+    "Properties": {
+      "Fill": "=RGBA(0,0,0,1)"
+    },
+    "Children": [
+      {
+        "Name": "TitleLabel",
+        "ControlTypeId": "label",
+        "Properties": {
+          "X":         "=0",
+          "Y":         "=60",
+          "Width":     "=Parent.Width",
+          "Height":    "=50",
+          "Text":      "=\"SUPER MARIO BROS\"",
+          "Color":     "=RGBA(204,0,0,1)",
+          "Size":      "=24",
+          "Bold":      "=true",
+          "Align":     "=Align.Center",
+          "Font":      "=Font.'Courier New'"
+        }
+      },
+      {
+        "Name": "SubtitleLabel",
+        "ControlTypeId": "label",
+        "Properties": {
+          "X":      "=0",
+          "Y":      "=118",
+          "Width":  "=Parent.Width",
+          "Height": "=28",
+          "Text":   "=\"POWER PLATFORM EDITION\"",
+          "Color":  "=RGBA(255,255,255,1)",
+          "Size":   "=12",
+          "Align":  "=Align.Center",
+          "Font":   "=Font.'Courier New'"
+        }
+      },
+      {
+        "Name": "PlayerNameLabel",
+        "ControlTypeId": "label",
+        "Properties": {
+          "X":      "=Parent.Width/2 - 140",
+          "Y":      "=260",
+          "Width":  "=140",
+          "Height": "=32",
+          "Text":   "=\"PLAYER NAME:\"",
+          "Color":  "=RGBA(255,255,255,1)",
+          "Size":   "=11",
+          "Align":  "=Align.Right",
+          "Font":   "=Font.'Courier New'"
+        }
+      },
+      {
+        "Name": "PlayerNameInput",
+        "ControlTypeId": "text_input",
+        "Properties": {
+          "X":            "=Parent.Width/2 + 8",
+          "Y":            "=260",
+          "Width":        "=130",
+          "Height":       "=32",
+          "Default":      "=\"MARIO\"",
+          "MaxLength":    "=8",
+          "Fill":         "=RGBA(40,40,40,1)",
+          "Color":        "=RGBA(255,220,0,1)",
+          "BorderColor":  "=RGBA(255,255,255,0.4)",
+          "Size":         "=12",
+          "Font":         "=Font.'Courier New'"
+        }
+      },
+      {
+        "Name": "StartButton",
+        "ControlTypeId": "button",
+        "Properties": {
+          "X":          "=Parent.Width/2 - 100",
+          "Y":          "=340",
+          "Width":      "=200",
+          "Height":     "=48",
+          "Text":       "=\"▶  PLAY  GAME\"",
+          "Fill":       "=RGBA(0,168,0,1)",
+          "Color":      "=RGBA(255,255,255,1)",
+          "Size":       "=14",
+          "Bold":       "=true",
+          "Font":       "=Font.'Courier New'",
+          "BorderRadius":"=6",
+          "OnSelect":   "=Navigate(GameScreen, ScreenTransition.Fade)"
+        }
+      },
+      {
+        "Name": "LeaderboardBtn",
+        "ControlTypeId": "button",
+        "Properties": {
+          "X":          "=Parent.Width/2 - 100",
+          "Y":          "=408",
+          "Width":      "=200",
+          "Height":     "=40",
+          "Text":       "=\"🏆  LEADERBOARD\"",
+          "Fill":       "=RGBA(0,0,180,1)",
+          "Color":      "=RGBA(255,255,255,1)",
+          "Size":       "=12",
+          "Font":       "=Font.'Courier New'",
+          "BorderRadius":"=6",
+          "OnSelect":   "=Navigate(LeaderboardScreen, ScreenTransition.Fade)"
+        }
+      },
+      {
+        "Name": "CopyrightLabel",
+        "ControlTypeId": "label",
+        "Properties": {
+          "X":      "=0",
+          "Y":      "=Parent.Height - 30",
+          "Width":  "=Parent.Width",
+          "Height": "=26",
+          "Text":   "=\"Fan-made recreation · Original © Nintendo 1985\"",
+          "Color":  "=RGBA(255,255,255,0.45)",
+          "Size":   "=9",
+          "Align":  "=Align.Center"
+        }
+      }
+    ]
+  }
+}
